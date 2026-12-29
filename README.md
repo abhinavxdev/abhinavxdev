@@ -32,5 +32,5 @@ I build practical AI systems — retrieval-augmented generation, safe text-to-SQ
 ## 📫 Connect
 
 - LinkedIn: https://www.linkedin.com/in/abhinav-maheshwari-39594a146
-- Email: abhinavmaheshwari71@gmail.com
+- Email: abhinavmaheshwari555@gmail.com
 - GitHub: https://github.com/abhinavxdev
