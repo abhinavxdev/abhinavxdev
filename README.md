@@ -1,89 +1,36 @@
-## About Me
+# Hi, I'm Abhinav Maheshwari 👋
 
-Full-stack developer with hands-on experience in **Python**, **JavaScript**, and modern web technologies.  
-Skilled in building clean, maintainable applications using **React** and **MySQL**.  
-Currently expanding into **Artificial Intelligence**, focusing on **LangGraph** and **LangFlow** for AI-driven systems.
+**AI/ML Engineer | MCA | LLM Fine-tuning | RAG | Python, FastAPI | Bengaluru**
 
----
+I build practical AI systems — retrieval-augmented generation, safe text-to-SQL, LLM fine-tuning and ML applications with clean, production-minded engineering: routing, grounding, citations, evaluation and honest refusal instead of hallucination.
 
-## Technical Skills
+📍 Bengaluru, India · 🔭 Open to AI/ML internships and entry-level roles (Bengaluru & remote)
 
-### Languages & Frameworks
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="36"/>
-</p>
+## 🚀 Featured projects
 
-### Databases
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" height="36"/>
-</p>
+- **[Hybrid-Chat-bot](https://github.com/abhinavxdev/Hybrid-Chat-bot)** — Hybrid RAG + SQL AI assistant with smart routing (RAG / SQL / HYBRID / REFUSE), safe read-only text-to-SQL, citations and honest refusal. Python, Streamlit, FAISS, SentenceTransformers, SQLite, sqlglot.
+- **[ReasearchRag](https://github.com/abhinavxdev/ReasearchRag)** — Local-first research PDF assistant with FastAPI, Streamlit, hybrid retrieval and stable page-level citations.
+- **[AI-Job-Application-Tracker](https://github.com/abhinavxdev/AI-Job-Application-Tracker)** — AI-powered job tracking from Gmail with a local privacy gate, Groq LLM structured extraction, SQLite and a Streamlit dashboard.
+- **[sarcasm_emotion_detection](https://github.com/abhinavxdev/sarcasm_emotion_detection)** — Multi-task CNN-BiLSTM text classifier for irony/sarcasm proxy and contextual emotion detection, with explainability and a Streamlit app.
+- **[Loan-Aproval](https://github.com/abhinavxdev/Loan-Aproval)** — Machine-learning loan approval prediction web app with Flask, scikit-learn and Docker.
+- **[Prep-For-Meeting-Agentic-AI](https://github.com/abhinavxdev/Prep-For-Meeting-Agentic-AI)** — Agentic AI meeting-preparation project.
 
-### Data & AI
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="36"/>
-</p>
+## 🛠️ Tech stack
 
-### Tools
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="36"/>
-</p>
+- **AI/ML:** LLM fine-tuning (LoRA), RAG, NLP, PyTorch, TensorFlow, scikit-learn, FAISS, ChromaDB, SentenceTransformers, LangGraph
+- **Languages:** Python, TypeScript, JavaScript, SQL
+- **Backend & APIs:** FastAPI, Flask, Streamlit, REST APIs
+- **Data:** SQLite, MySQL, Apache Spark
+- **Cloud & DevOps:** AWS, Docker, Git, GitHub
+- **Frontend:** React, HTML, CSS
 
----
+## 🌱 Currently
 
-*Focused on writing reliable code and continuously improving through real-world projects.*
+- Building grounded GenAI systems with retrieval, SQL safety and evaluation.
+- Looking for AI/ML internship / entry-level opportunities in Bengaluru and remote.
 
+## 📫 Connect
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=abhinavxdev&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=abhinavxdev&theme=dark&hide_border=false)
-<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=abhinavxdev&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
----
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abhinavxdev&theme=github-dark)
-
-
-<picture>
-  <source 
-    media="(prefers-color-scheme: dark)" 
-    srcset="https://raw.githubusercontent.com/abhinavxdev/abhinavxdev/output/pacman-contribution-graph-dark.svg"
-  />
-  <source 
-    media="(prefers-color-scheme: light)" 
-    srcset="https://raw.githubusercontent.com/abhinavxdev/abhinavxdev/output/pacman-contribution-graph.svg"
-  />
-  <img 
-    alt="Pacman contribution graph" 
-    src="https://raw.githubusercontent.com/abhinavxdev/abhinavxdev/output/pacman-contribution-graph.svg"
-  />
-</picture>
-
-
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>Hello, World!</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-<div align="center"> <a href="https://www.linkedin.com/in/abhinav-maheshwari-39594a146/" target="_blank"> <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" /> </a> <a href="mailto:abhinavmaheshwari555@gmail.com" target="_blank"> <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo" /> </a> </div>
-  </body>
-</html>
-
-
-
-[![](https://visitcount.itsvg.in/api?id=abhinavxdev&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- LinkedIn: https://www.linkedin.com/in/abhinav-maheshwari-39594a146
+- Email: abhinavmaheshwari71@gmail.com
+- GitHub: https://github.com/abhinavxdev
